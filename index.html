@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Restaurante Sabor Caseiro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- CSS externo -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Ícones Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <h1>🍴 Restaurante Sabor Caseiro</h1>
+    <p>Comida caseira feita com carinho</p>
+  </header>
+
+  <nav>
+    <a href="#" onclick="mostrar('inicio')"><i class="fas fa-home"></i> Início</a>
+    <a href="#" onclick="mostrar('cardapio')"><i class="fas fa-utensils"></i> Cardápio</a>
+    <a href="#" onclick="mostrar('contato')"><i class="fas fa-envelope"></i> Contato</a>
+  </nav>
+
+  <main id="inicio">
+    <h2>Bem-vindo!</h2>
+    <p>Este é o site do restaurante. Aqui você encontra nosso cardápio e informações de contato.</p>
+<img src="https://images.pexels.com/photos/262978/pexels-photo-262978.jpeg" 
+     alt="Imagem de restaurante" 
+     class="banner">
+
+
+  </main>
+
+  <section id="cardapio" style="display:none;">
+    <h2>Cardápio</h2>
+    <div class="card"><h3>🍝 Macarrão à Bolonhesa</h3><p>Clássico italiano com molho caseiro.</p></div>
+    <div class="card"><h3>🍗 Frango Assado com Ervas</h3><p>Assado lentamente com temperos especiais.</p></div>
+    <div class="card"><h3>🥗 Salada Vinagrete</h3><p>Refrescante e leve, ideal para acompanhar.</p></div>
+    <div class="card"><h3>🍛 Feijoada Completa</h3><p>O sabor tradicional brasileiro.</p></div>
+    <div class="card"><h3>🍽️ Risotto de Camarão</h3><p>Delicioso e cremoso, feito com camarões frescos.</p></div>
+  </section>
+
+  <section id="contato" style="display:none;">
+    <h2>Contato</h2>
+    <p><i class="fas fa-phone"></i> <a href="tel:+5579999999999">(79) 99999-9999</a></p>
+    <p><i class="fas fa-envelope"></i> <a href="mailto:contato@restaurante.com">contato@restaurante.com</a></p>
+    <p><i class="fab fa-instagram"></i> <a href="https://instagram.com/restaurante_saborcaseiro" target="_blank">@restaurante_saborcaseiro</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Restaurante Sabor Caseiro | Endereço: Rua Principal, 123 - Itabaianinha/SE</p>
+    <p>Horário: Seg a Dom - 11h às 23h</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

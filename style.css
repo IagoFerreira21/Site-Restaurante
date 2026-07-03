@@ -1,0 +1,109 @@
+style.css
+/* Estilo geral */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  background-color: #fafafa;
+  color: #333;
+}
+
+/* Cabeçalho */
+header {
+  background: linear-gradient(135deg, #d32f2f, #b71c1c);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+header h1 {
+  margin: 0;
+  font-size: 2.5em;
+}
+header p {
+  margin: 10px 0 0;
+}
+
+/* Menu */
+nav {
+  background-color: #333;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+nav a {
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+nav a:hover {
+  background-color: #d32f2f;
+}
+
+/* Banner */
+.banner {
+  max-width: 100%;        /* ocupa toda a largura */
+  height: auto;           /* mantém proporção */
+  border-radius: 10px;    /* cantos arredondados */
+  margin-top: 20px;       /* espaço acima */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* sombra suave */
+}
+
+
+/* Conteúdo */
+main, section {
+  padding: 40px;
+  text-align: center;
+}
+h2 {
+  color: #d32f2f;
+}
+
+/* Cardápio */
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 500px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.card h3 {
+  margin: 0 0 10px;
+  color: #333;
+}
+
+/* Contato */
+#contato p {
+  font-size: 18px;
+  margin: 10px 0;
+}
+#contato i {
+  margin-right: 8px;
+}
+.fa-instagram {
+  color: #E1306C;
+}
+
+/* Rodapé */
+footer {
+  background-color: #222;
+  color: #ccc;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+  }
+  nav a {
+    text-align: center;
+    padding: 12px;
+  }
+  .card {
+    margin: 10px;
+    padding: 15px;
+  }
+}
